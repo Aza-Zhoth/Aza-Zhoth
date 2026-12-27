@@ -1,16 +1,34 @@
-## Hi there 👋
+# 你好，欢迎来到我的 GitHub
 
 <!--
-**Aza-Zhoth/Aza-Zhoth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+填写说明
+1. 把标题改成你希望公开展示的名字或昵称。
+2. 把准备好的栏目移到注释外，再把示例文字换成自己的内容。
+3. 暂时没有内容的栏目可以留在注释里，主页不会显示它们。
 
-Here are some ideas to get you started:
+## 关于我
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+我目前在【领域或方向】学习，最近在做【正在进行的项目或练习】。
+
+## 代表项目
+
+### 项目名称
+
+一句话说明项目解决什么问题，再写清楚自己负责的部分。
+
+[查看项目](https://github.com/你的用户名/你的项目仓库)
+
+### 项目名称
+
+写出一个可展示的成果，例如演示、实验结果或可复现的教程。
+
+[查看项目](https://github.com/你的用户名/你的项目仓库)
+
+## 近期学习
+
+- 【正在学习的主题】 · 【当前进度或下一步】
+
+## 联系我
+
+- [个人网站或其他公开联系方式](https://example.com)
 -->
